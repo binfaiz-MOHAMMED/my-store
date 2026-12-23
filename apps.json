@@ -1,0 +1,55 @@
+{
+  "apps": [
+    {
+      "id": "debts",
+      "name": "ديوني",
+      "package": "com.example.debts",
+      "category": "تطبيقاتي",
+      "description": "ميزانية شخصية: الدخل والأقساط والمصروفات.",
+      "icon": "",
+      "source": "apk",
+      "version": "1.0.0",
+      "url": ""
+    },
+    {
+      "id": "wedding",
+      "name": "مناسباتي",
+      "package": "com.example.mnasabati",
+      "category": "تطبيقاتي",
+      "description": "تنظيم دعوات الزواج والمناسبات.",
+      "icon": "",
+      "source": "apk",
+      "version": "1.0.0",
+      "url": ""
+    },
+    {
+      "id": "fossify-calendar",
+      "name": "Fossify Calendar",
+      "package": "org.fossify.calendar",
+      "category": "مفتوحة المصدر",
+      "description": "تقويم بسيط بدون إعلانات.",
+      "icon": "",
+      "source": "fdroid"
+    },
+    {
+      "id": "fossify-notes",
+      "name": "Fossify Notes",
+      "package": "org.fossify.notes",
+      "category": "مفتوحة المصدر",
+      "description": "ملاحظات وقوائم مهام.",
+      "icon": "",
+      "source": "github",
+      "repo": "FossifyOrg/Notes"
+    },
+    {
+      "id": "whatsapp",
+      "name": "واتساب",
+      "package": "com.whatsapp",
+      "category": "روابط رسمية",
+      "description": "يفتح صفحة التطبيق الرسمية في Google Play.",
+      "icon": "",
+      "source": "link",
+      "url": "https://play.google.com/store/apps/details?id=com.whatsapp"
+    }
+  ]
+}
