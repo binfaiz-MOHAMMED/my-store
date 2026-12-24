@@ -50,6 +50,18 @@
       "icon": "",
       "source": "link",
       "url": "https://play.google.com/store/apps/details?id=com.whatsapp"
+    },
+    {
+      "id": "com-binfaiz-khafeef",
+      "name": "خفيف",
+      "package": "com.binfaiz.khafeef",
+      "category": "تطبيقاتي",
+      "description": "تطبيق الكشف عن التطبيقات بجوالك",
+      "icon": "",
+      "source": "apk",
+      "version": "2.0.0",
+      "versionCode": 1,
+      "url": "https://github.com/binfaiz-MOHAMMED/my-store/releases/download/com-binfaiz-khafeef-v2.0.0/com-binfaiz-khafeef-v2.0.0-1798088392142.apk"
     }
   ]
 }
