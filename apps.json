@@ -59,6 +59,15 @@
       "description": "تطبيق الكشف عن التطبيقات بجوالك",
       "icon": "",
       "source": "apk",
+      "details": "",
+      "whatsNew": "أظهار التحديثات بالنطبيقات",
+      "updatedAt": "2026-12-24",
+      "screenshots": [
+        "https://raw.githubusercontent.com/binfaiz-MOHAMMED/my-store/main/screenshots/com-binfaiz-khafeef-1798089730688.jpg",
+        "https://raw.githubusercontent.com/binfaiz-MOHAMMED/my-store/main/screenshots/com-binfaiz-khafeef-1798089732728.jpg",
+        "https://raw.githubusercontent.com/binfaiz-MOHAMMED/my-store/main/screenshots/com-binfaiz-khafeef-1798089734470.jpg",
+        "https://raw.githubusercontent.com/binfaiz-MOHAMMED/my-store/main/screenshots/com-binfaiz-khafeef-1798089736202.jpg"
+      ],
       "version": "2.0.0",
       "versionCode": 1,
       "url": "https://github.com/binfaiz-MOHAMMED/my-store/releases/download/com-binfaiz-khafeef-v2.0.0/com-binfaiz-khafeef-v2.0.0-1798088392142.apk"
